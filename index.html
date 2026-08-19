@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Traffic Monitoring System</title>
+
+<!-- Leaflet -->
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<!-- Leaflet Routing Machine -->
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css"/>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🚦 Smart Traffic Monitoring System</h1>
+
+<p>Smarter Transportation for Daily Commuters</p>
+
+</header>
+
+<div class="container">
+
+<div class="sidebar">
+
+<h2>Journey Details</h2>
+
+<label>Source</label>
+
+<input
+type="text"
+id="from"
+placeholder="Example: New York">
+
+<label>Destination</label>
+
+<input
+type="text"
+id="to"
+placeholder="Example: Washington DC">
+
+<button id="findRoute">
+
+Find Route
+
+</button>
+
+<hr>
+
+<h2>Travel Details</h2>
+
+<p><b>Distance</b></p>
+
+<div id="distance">
+
+--
+
+</div>
+
+<p><b>Estimated Time</b></p>
+
+<div id="duration">
+
+--
+
+</div>
+
+<p><b>Traffic</b></p>
+
+<div id="traffic">
+
+--
+
+</div>
+
+<p><b>Pollution</b></p>
+
+<div id="pollution">
+
+--
+
+</div>
+
+<p><b>Smart Recommendation</b></p>
+
+<div id="recommendation">
+
+--
+
+</div>
+
+<hr>
+
+<h2>Directions</h2>
+
+<ol id="directions">
+
+<li>Enter Source & Destination</li>
+
+</ol>
+
+</div>
+
+<div id="map"></div>
+
+</div>
+
+<!-- Leaflet -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- Routing -->
+<script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js"></script>
+
+<!-- Geocoder -->
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.css"/>
+
+<script src="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
